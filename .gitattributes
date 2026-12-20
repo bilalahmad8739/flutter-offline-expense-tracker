@@ -1,0 +1,7 @@
+# Keep GitHub language stats showing Dart, not C++/CMake from platform runners
+linux/** linguist-vendored
+windows/** linguist-vendored
+macos/** linguist-vendored
+ios/** linguist-vendored
+android/** linguist-vendored
+web/** linguist-vendored
